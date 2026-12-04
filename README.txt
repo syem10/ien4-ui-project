@@ -1,1 +1,0 @@
-The SQLite database will be created here when database functionality is implemented.
