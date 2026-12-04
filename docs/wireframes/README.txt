@@ -1,0 +1,1 @@
+Save your low-fidelity wireframe images or exported PDF files in this folder.

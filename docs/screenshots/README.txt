@@ -1,0 +1,1 @@
+Save application screenshots, including before-and-after usability fixes, in this folder.
